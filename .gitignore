@@ -1,0 +1,10 @@
+node_modules
+dist
+.nx
+*.sqlite
+.env
+.DS_Store
+*.log
+coverage
+
+.angular
